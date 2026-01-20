@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("46-return-numbers-from-methods")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+88cd1f50c36707b6c838ed16801054c5500f85eb")]
 [assembly: System.Reflection.AssemblyProductAttribute("46-return-numbers-from-methods")]
 [assembly: System.Reflection.AssemblyTitleAttribute("46-return-numbers-from-methods")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

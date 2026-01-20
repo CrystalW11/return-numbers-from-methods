@@ -12,3 +12,4 @@ D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debu
 D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\46-return-numbers-from-methods.pdb
 D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\46-return-numbers-from-methods.genruntimeconfig.cache
 D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\ref\46-return-numbers-from-methods.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\46-return-numbers-from-methods.sourcelink.json
