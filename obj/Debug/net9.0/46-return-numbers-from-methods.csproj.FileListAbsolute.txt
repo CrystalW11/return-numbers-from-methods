@@ -1,0 +1,14 @@
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\bin\Debug\net9.0\46-return-numbers-from-methods.exe
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\bin\Debug\net9.0\46-return-numbers-from-methods.deps.json
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\bin\Debug\net9.0\46-return-numbers-from-methods.runtimeconfig.json
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\bin\Debug\net9.0\46-return-numbers-from-methods.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\bin\Debug\net9.0\46-return-numbers-from-methods.pdb
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\46-return-numbers-from-methods.GeneratedMSBuildEditorConfig.editorconfig
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\46-return-numbers-from-methods.AssemblyInfoInputs.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\46-return-numbers-from-methods.AssemblyInfo.cs
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\46-return-numbers-from-methods.csproj.CoreCompileInputs.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\46-return-numbers-from-methods.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\refint\46-return-numbers-from-methods.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\46-return-numbers-from-methods.pdb
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\46-return-numbers-from-methods.genruntimeconfig.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\46-return-numbers-from-methods\obj\Debug\net9.0\ref\46-return-numbers-from-methods.dll
